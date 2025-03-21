@@ -1,4 +1,4 @@
-# مرحبًا بكم في صفحة إبراهيم بن الشيخ أحمد المطور! 👋
+[https://github.com/ebbbsfhgmail/Ebrahim-.wiki.git](https://github.com/ebbbsfhgmail/Ebrahim-.wiki.git)# مرحبًا بكم في صفحة إبراهيم بن الشيخ أحمد المطور! 👋
 
 ![صورة إبراهيم](https://i.postimg.cc/9MpjrJ4L/image.jpg)
 
@@ -23,7 +23,3 @@
 4. ارسل التغييرات (`git commit -am 'Add some feature'`).
 5. ادفع التغييرات (`git push origin feature/NewFeature`).
 6. افتح طلب سحب (Pull Request).
-
----
-
-تم إنشاء هذه الصفحة بواسطة [إبراهيم بن الشيخ أحمد](https://github.com/ebbbsfhgmail).
